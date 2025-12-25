@@ -10,7 +10,7 @@ const HomePage = () => {
   const { t } = useLanguage();
 
   const features = [
-    { icon: Cloud, title: 'Weather Intelligence', description: "Real-time weather forecasts and alerts tailored for Kerala's climate" },
+    { icon: Cloud, title: 'Weather Intelligence', description: "Real-time weather forecasts and alerts tailored to diverse agricultural climates worldwide." },
     { icon: TrendingUp, title: 'Market Insights', description: 'Live market prices and trends to maximize your profits' },
     { icon: Shield, title: 'Disease Detection', description: 'AI-powered crop disease identification and treatment recommendations' },
     { icon: Users, title: 'Expert Support', description: '24/7 AI assistant for all your farming questions' },
@@ -36,11 +36,11 @@ const HomePage = () => {
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight drop-shadow-lg">
-            {t('Ai-Powered Farming Assistant for Kerala')}
+            {t('AI-Powered Farming Assistant for Global Agriculture')}
           </h1>
 
           <p className="text-xl text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed drop-shadow-md">
-            {t('Empowering kerala farmers with smart technology for better crops, weather insights, and market intelligence')}
+            {t('Empowering farmers worldwide with smart technology for better crops, real-time weather insights, and market intelligence')}
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -73,7 +73,7 @@ const HomePage = () => {
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Smart Farming Solutions</h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Comprehensive tools designed specifically for Kerala's agricultural landscape
+              A comprehensive suite of AI-powered tools designed to adapt to diverse agricultural landscapes worldwide.
             </p>
           </div>
 
@@ -107,7 +107,7 @@ const HomePage = () => {
           </h2>
 
           <p className="text-xl text-green-100 mb-8 max-w-2xl mx-auto">
-            Join thousands of Kerala farmers using AI to improve yields and profits.
+            Join thousands of farmers worldwide using AI to improve yields and increase profitability.
           </p>
 
           <Link

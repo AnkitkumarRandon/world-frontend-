@@ -19,7 +19,7 @@ const Footer = () => {
               <div className="bg-green-600 p-2 rounded-lg">
                 <Sprout className="h-6 w-6 text-white" />
               </div>
-              <span className="text-xl font-bold">KeralaFarm AI</span>
+              <span className="text-xl font-bold">AgroMind AI</span>
             </div>
 
             <p className="text-gray-300 mb-4 max-w-md">
@@ -67,7 +67,7 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-center space-x-2 text-gray-300">
                 <Mail className="h-4 w-4" />
-                <span className="text-sm">support@keralafarm.ai</span>
+                <span className="text-sm">support@worldfarm.ai</span>
               </li>
               <li className="flex items-center space-x-2 text-gray-300">
                 <Phone className="h-4 w-4" />

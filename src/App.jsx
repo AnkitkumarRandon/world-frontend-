@@ -55,6 +55,8 @@ import Chatbot from './pages/KnowledgeEngine';
 import AddCropEvent from './pages/AddCropEvent';
 import MediatorPage from './pages/MediatorPage';
 import UploadModel from './pages/UploadModel';
+import CarbonWidget from './components/CarbonWidget';
+import CarbonPage from './pages/CarbonPage';
 
 function App() {
   const [isLogged, setIsLogged] = useState(false);
@@ -95,6 +97,8 @@ function App() {
                 <Route path="/farms" element={<AllPlots />} />
                 <Route path="/farms/:id" element={<PlotDetails />} />
                 <Route path="/farms/add" element={<AddPlot />} />
+
+                <Route path="/carbon" element={<CarbonPage/>} />
 
                 {/* OTP */}
                 <Route path="/verify-otp" element={<VerifyOtp />} />

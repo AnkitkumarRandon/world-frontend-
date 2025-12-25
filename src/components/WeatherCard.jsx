@@ -85,13 +85,13 @@ const WeatherCard = ({ Weather, setWeather }) => {
           </div>
 
           {/* Detect Location Button */}
-          <button
+          {/* <button
             type="button"
             onClick={detectLocation}
             className="self-end sm:self-auto w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-lg bg-blue-100 hover:bg-blue-200 transition"
           >
             <LocateFixed className="h-4 w-4 sm:h-5 sm:w-5 text-blue-600" />
-          </button>
+          </button> */}
         </div>
       </div>
 
@@ -140,7 +140,8 @@ const WeatherCard = ({ Weather, setWeather }) => {
       </div>
 
       {/* FORECAST */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
+
         {Weather.forecast.forecastday.map((day, index) => (
           <div
             key={index}
